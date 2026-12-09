@@ -1,0 +1,1 @@
+19 capturas de 2026-03-14 (nome original preservado em `inventario_evidencias.csv`; aqui com `_` no lugar dos espaços). Não editar, não recortar, não anotar sobre o original — anotações em cópia. Barra lateral de algumas capturas mostra títulos de outras conversas do usuário: considerar versão redigida para peças públicas, mantendo o original intacto.

@@ -1,0 +1,8 @@
+_FORA_DE_ESCOPO/
+.env
+*.key
+*.token
+.DS_Store
+Thumbs.db
+# Para versionar só o índice e manter imagens fora do Git, descomente:
+# 03_EVIDENCIAS/screenshots/*.png
